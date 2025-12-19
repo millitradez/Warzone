@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stripe Landing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Your App</h1>
+    <p>Get started with our service today!</p>
+    <a href="https://buy.stripe.com/test_link" class="btn">Pay with Stripe</a>
+  </div>
+</body>
+</html>
